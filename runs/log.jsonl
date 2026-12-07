@@ -1,0 +1,2 @@
+{"run": 1, "at": "2026-12-07T11:51:47", "plan": {"vans": 1, "second_trip": true, "bags": {"Harbour": 20}, "overtime_min": 30}, "feasible": false, "cost": null, "vans_used": 1, "late_min": 10, "over_the_shift_min": 0, "bags_over": 0, "not_served": []}
+{"run": 2, "at": "2026-12-07T11:51:57", "plan": {"vans": 1, "second_trip": true, "bags": {"Harbour": 20}, "overtime_min": 30, "optional": {"Market": 0}}, "feasible": true, "cost": 390, "vans_used": 1, "late_min": 0, "over_the_shift_min": 0, "bags_over": 0, "not_served": ["Market"]}

@@ -12,7 +12,7 @@ fi
 #   --sandbox                     The wall: every shell command the agent runs stays inside it.
 #   --autopilot                   The agent works on its own until the job is done. It does not stop to
 #                                 ask you. You still see every step; press Esc twice to stop it and type.
-#   --max-autopilot-continues 8   It may carry on by itself at most 8 times, then it stops and waits for you.
+#   --max-autopilot-continues 9   It may carry on by itself at most 9 times, then it stops and waits for you.
 #   --allow-tool='shell(uv)'      It may run uv commands without asking: the ground (uv run python
 #                                 deliveries.py '<plan>') and the tests. Copilot names every uv command
 #                                 just "uv", so a rule for "uv run" alone would never match.

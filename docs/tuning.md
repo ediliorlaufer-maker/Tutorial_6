@@ -4,18 +4,18 @@ Change one thing at a time. Fill in each ________.
 
 ## Run 1
 
-- Score: ____ of 8. Runs used: ____. Final round: ____ ₪. Credits (`Session: … AIC used`): ____.
-- The ✗ (or the thing) I want to make better: ________
-- Where I saw it (a line in `docs/round-plan.md` or a run in `runs/log.jsonl`): ________
+- Score: 7 of 8. Runs used: 3. Final round: 390 ₪. Credits (`Session: … AIC used`): not seen.
+- The ✗ (or the thing) I want to make better: 8 bags ordered for tomorrow are not on the van
+- Where I saw it (a line in `docs/round-plan.md` or a run in `runs/log.jsonl`):docs/round-plan.md
 
 ## My change
 
-- File and line: ________
-- What I changed, in one sentence: ________
-- What I expect run 2 to do differently: ________
+- File and line: start-shop-helper, line 15
+- What I changed, in one sentence: changed the 8 into a 9
+- What I expect run 2 to do differently: to have no errors
 
 ## Run 2
 
-- Score: ____ of 8. Runs used: ____. Final round: ____ ₪. Credits: ____.
-- Did it do what I expected? ________
+- Score: 7 of 8. Runs used: 2 . Final round: 390 ₪. Credits: 0.62 AIC used.
+- Did it do what I expected? no
 - My neighbour's change, and what it did: ________
